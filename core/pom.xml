@@ -11,7 +11,7 @@
   </parent>
 
   <properties>
-    <jackson.version>2.23.0</jackson.version>
+    <jackson.version>2.23.1</jackson.version>
     <junit.version>5.14.4</junit.version>
     <jakarta.annotation.version>3.0.0</jakarta.annotation.version>
   </properties>
